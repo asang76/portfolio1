@@ -9,13 +9,13 @@ export const siteData = {
       "4+ years shipping production apps",
       "10,000+ active users supported",
       "Fintech, manufacturing, and product websites",
-      "Performance-focused React and Next.js delivery"
+      "Performance-focused React and Next.js delivery",
     ],
     stats: [
       { label: "Years shipping products", value: "4+" },
       { label: "Active users supported", value: "10k+" },
-      { label: "Production platforms", value: "Web + Mobile" }
-    ]
+      { label: "Production platforms", value: "Web + Mobile" },
+    ],
   },
   featuredProjects: [
     {
@@ -29,7 +29,7 @@ export const siteData = {
         "A vivid home ownership rewards website built to communicate calculators, savings goals, and a modern consumer fintech brand.",
       accent: "Pink / Violet",
       visual: "klink",
-      image: "/klink-website.png.png"
+      image: "/klink-website.png.png",
     },
     {
       name: "Keyzy Website",
@@ -42,7 +42,7 @@ export const siteData = {
         "A rent-to-own product website focused on trust, conversion, and explaining a complex housing model in a clear visual flow.",
       accent: "Orange / Magenta",
       visual: "keyzy",
-      image: "/keyzy-website.png.png"
+      image: "/keyzy-website.png.png",
     },
     {
       name: "Barcode India",
@@ -55,7 +55,7 @@ export const siteData = {
         "A manufacturing and supply chain website centered on visibility, intelligence, and enterprise-grade digital communication.",
       accent: "Industrial Orange",
       visual: "barcode",
-      image: "/barcodeindia.png.png"
+      image: "/barcodeindia.png.png",
     },
     {
       name: "Super Sales",
@@ -68,7 +68,7 @@ export const siteData = {
         "An engineering-focused corporate site designed to showcase precision, reliability, and industrial strength through modern layout and imagery.",
       accent: "Deep Teal",
       visual: "supersales",
-      image: "/supersales.png.png"
+      image: "/supersales.png.png",
     },
     {
       name: "Klink Mobile App",
@@ -81,25 +81,25 @@ export const siteData = {
         "A mobile-first app for aspiring home buyers in the UK, combining spending insights, saving tools, and mortgage readiness features.",
       accent: "App UI / Product Design",
       visual: "klink-mobile",
-      image: "/klink-mobile.png.png"
-    }
+      image: "/klink-mobile.png.png",
+    },
   ],
   capabilities: [
     {
       title: "Design-aware frontend execution",
       description:
-        "I translate product direction and visual references into polished responsive interfaces without losing performance or usability."
+        "I translate product direction and visual references into polished responsive interfaces without losing performance or usability.",
     },
     {
       title: "Scalable architecture",
       description:
-        "My projects use reusable components, predictable state patterns, and maintainable frontend systems for teams that ship continuously."
+        "My projects use reusable components, predictable state patterns, and maintainable frontend systems for teams that ship continuously.",
     },
     {
       title: "Product storytelling",
       description:
-        "I build landing pages and product surfaces that explain value clearly while still feeling premium, modern, and interactive."
-    }
+        "I build landing pages and product surfaces that explain value clearly while still feeling premium, modern, and interactive.",
+    },
   ],
   about: {
     summary:
@@ -108,21 +108,22 @@ export const siteData = {
       {
         role: "Mobile Engineer, Keyzy",
         detail:
-          "Leading React Native work for Klink and related fintech experiences, shipping financial planning, transaction insight, and budgeting modules."
+          "Leading React Native work for Klink and related fintech experiences, shipping financial planning, transaction insight, and budgeting modules.",
       },
       {
         role: "Frontend and Mobile Developer, Moshi Moshi",
         detail:
-          "Built production web and mobile applications with React, Next.js, and React Native for consumer and operational products."
+          "Built production web and mobile applications with React, Next.js, and React Native for consumer and operational products.",
       },
       {
         role: "Frontend Developer, Bootestech and Fyra Insight",
         detail:
-          "Delivered dashboards, WordPress websites, and Vue.js marketing work with a focus on speed, clarity, and responsive behavior."
-      }
+          "Delivered dashboards, WordPress websites, and Vue.js marketing work with a focus on speed, clarity, and responsive behavior.",
+      },
     ],
-    skills: [
+    skillsFrontend: [
       "Next.js",
+      "WordPress",
       "React",
       "React Native",
       "TypeScript",
@@ -132,9 +133,6 @@ export const siteData = {
       "Tailwind CSS",
       "Material UI",
       "Vue 3",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
       "AWS",
       "Firebase",
       "WebSocket",
@@ -143,20 +141,22 @@ export const siteData = {
       "Jira",
       "Performance Optimization",
       "Responsive Design",
-      "API Integration"
-    ]
+      "API Integration",
+      "Three js"
+    ],
+    skillsBackend: ["Node.js", "Express.js", "MongoDB"],
   },
   contact: {
     email: "asangtamgadge70@gmail.com",
     phone: "+91 7774834266",
-    location: "Pune, Maharashtra, India"
+    location: "Pune, Maharashtra, India",
   },
   social: {
     github: "https://github.com/AsangTamgadge",
-    linkedin: "https://www.linkedin.com/in/asang-tamgadge-2a0526110/"
+    linkedin: "https://www.linkedin.com/in/asang-tamgadge-2a0526110/",
   },
   education: {
     title: "Automobile Engineering Diploma",
-    institution: "North Maharashtra University"
-  }
+    institution: "North Maharashtra University",
+  },
 };
