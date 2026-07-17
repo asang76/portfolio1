@@ -9,7 +9,7 @@ export default function ContactPage() {
       <SectionHeading
         eyebrow="Contact"
         title="Let’s create something sharp, modern, and memorable"
-        description="This page is ready for your real contact details, resume link, and social profiles."
+        description="Reach out directly by email or phone, or find me on GitHub and LinkedIn below."
       />
 
       <div className="contact-layout">

@@ -29,7 +29,7 @@ export const siteData = {
         "A vivid home ownership rewards website built to communicate calculators, savings goals, and a modern consumer fintech brand.",
       accent: "Pink / Violet",
       visual: "klink",
-      image: "/klink-website.png.png",
+      image: "/klink-website.png",
     },
     {
       name: "Keyzy Website",
@@ -42,7 +42,7 @@ export const siteData = {
         "A rent-to-own product website focused on trust, conversion, and explaining a complex housing model in a clear visual flow.",
       accent: "Orange / Magenta",
       visual: "keyzy",
-      image: "/keyzy-website.png.png",
+      image: "/keyzy-website.png",
     },
     {
       name: "Barcode India",
@@ -55,7 +55,7 @@ export const siteData = {
         "A manufacturing and supply chain website centered on visibility, intelligence, and enterprise-grade digital communication.",
       accent: "Industrial Orange",
       visual: "barcode",
-      image: "/barcodeindia.png.png",
+      image: "/barcodeindia.png",
     },
     {
       name: "Super Sales",
@@ -68,7 +68,7 @@ export const siteData = {
         "An engineering-focused corporate site designed to showcase precision, reliability, and industrial strength through modern layout and imagery.",
       accent: "Deep Teal",
       visual: "supersales",
-      image: "/supersales.png.png",
+      image: "/supersales.png",
     },
     {
       name: "Klink Mobile App",
@@ -81,7 +81,7 @@ export const siteData = {
         "A mobile-first app for aspiring home buyers in the UK, combining spending insights, saving tools, and mortgage readiness features.",
       accent: "App UI / Product Design",
       visual: "klink-mobile",
-      image: "/klink-mobile.png.png",
+      image: "/klink-mobile.png",
     },
   ],
   capabilities: [

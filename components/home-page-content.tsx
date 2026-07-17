@@ -1,20 +1,17 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import { HeroParticleGridMount } from "@/components/hero-particle-grid-mount";
+import { ProjectCard } from "@/components/project-card";
 import { Reveal } from "@/components/reveal";
 import { siteData } from "@/data/site-data";
 
 export function HomePageContent() {
   return (
-    <div className="home-page home-page-orbits">
-      <div className="site-orb site-orb-1" aria-hidden="true" />
-      <div className="site-orb site-orb-2" aria-hidden="true" />
-      <div className="site-orb site-orb-3" aria-hidden="true" />
-      <div className="site-orb site-orb-4" aria-hidden="true" />
-      <div className="site-orb site-orb-5" aria-hidden="true" />
-
+    <div className="home-page">
       <section className="opal-hero">
+        <HeroParticleGridMount />
+
         <div className="opal-hero-copy hero-copy-animated">
           <p className="eyebrow hero-line hero-line-1">{siteData.hero.eyebrow}</p>
           <h1 className="hero-line hero-line-2">{siteData.hero.title}</h1>
@@ -40,15 +37,6 @@ export function HomePageContent() {
             ))}
           </div>
         </div>
-
-        <div className="opal-sphere-stage" aria-hidden="true">
-          <div className="hero-orbit hero-orbit-main" />
-          <div className="hero-orbit hero-orbit-secondary" />
-          <div className="hero-orbit hero-orbit-tertiary" />
-          {/* <div className="opal-sphere-caption">
-          
-          </div> */}
-        </div>
       </section>
 
       <Reveal className="opal-intro" threshold={0.08}>
@@ -64,57 +52,7 @@ export function HomePageContent() {
       <section className="opal-project-ribbon">
         {siteData.featuredProjects.map((project, index) => (
           <Reveal key={project.slug} delay={index * 70} threshold={0.12}>
-            <article className={`opal-project opal-project-${project.visual}`}>
-              <div className="opal-project-copy">
-                <span className="card-tag">{project.category}</span>
-                <h3>{project.name}</h3>
-                <p>{project.description}</p>
-                <div className="showcase-meta">
-                  <span>{project.role}</span>
-                  <span>{project.accent}</span>
-                </div>
-                <div className="card-pills">
-                  {project.stack.map((item) => (
-                    <span className="pill" key={item}>
-                      {item}
-                    </span>
-                  ))}
-                </div>
-                <div className="hero-actions">
-                  <a
-                    className="button button-secondary"
-                    href={project.url}
-                    rel="noreferrer"
-                    target="_blank"
-                  >
-                    Visit website
-                  </a>
-                </div>
-              </div>
-
-              <div className="opal-project-art">
-                <div className="opal-browser">
-                  <div className="opal-browser-bar">
-                    <span />
-                    <span />
-                    <span />
-                  </div>
-                  <div className="opal-browser-screen">
-                    <div className="opal-glow opal-glow-a" />
-                    <div className="opal-glow opal-glow-b" />
-                    <Image
-                      alt={project.name}
-                      className="opal-project-image"
-                      fill
-                      sizes="(max-width: 980px) 100vw, 50vw"
-                      src={project.image}
-                    />
-                    <div className="opal-chip opal-chip-a" />
-                    <div className="opal-chip opal-chip-b" />
-                  </div>
-                </div>
-              </div>
-            </article>
+            <ProjectCard project={project} index={index} />
           </Reveal>
         ))}
       </section>
@@ -133,30 +71,6 @@ export function HomePageContent() {
                 <h3>{capability.title}</h3>
                 <p>{capability.description}</p>
               </article>
-            </Reveal>
-          ))}
-        </div>
-      </Reveal>
-
-      <Reveal className="opal-links-section" threshold={0.08}>
-        <div className="section-intro">
-          <p className="eyebrow">Live Links</p>
-          <h2>Real projects already out in the world.</h2>
-        </div>
-
-        <div className="opal-link-grid">
-          {siteData.featuredProjects.map((project, index) => (
-            <Reveal key={project.name} delay={index * 70} threshold={0.12}>
-              <a
-                className="opal-link-card lift-card"
-                href={project.url}
-                rel="noreferrer"
-                target="_blank"
-              >
-                <span>{project.category}</span>
-                <strong>{project.name}</strong>
-                <p>{project.url.replace("https://", "")}</p>
-              </a>
             </Reveal>
           ))}
         </div>
